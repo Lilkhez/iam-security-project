@@ -2,7 +2,7 @@
 
 Terraform code that replaces a shared root login with individual IAM users, department groups and least-privilege permissions.
 
-Companion to my Medium post: [link]
+Companion to my Medium post: https://medium.com/@horlanrewaju06/when-security-is-an-afterthought-securing-a-startups-aws-account-with-iam-a1ef674916dc
 
 ## The scenario
 
